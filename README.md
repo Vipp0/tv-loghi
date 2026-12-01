@@ -35,6 +35,8 @@ così i loghi compaiono anche nella guida delle app Plex (Apple TV, iOS, Android
 | Sci-Fi Channel | <img src="generalisti/epg/sci-fi-channel.png" height="40"> | `https://raw.githubusercontent.com/Vipp0/tv-loghi/main/generalisti/epg/sci-fi-channel.png` |
 | Starchannel | <img src="generalisti/epg/starchannel.png" height="40"> | `https://raw.githubusercontent.com/Vipp0/tv-loghi/main/generalisti/epg/starchannel.png` |
 | Central TV | <img src="generalisti/epg/central-tv.png" height="40"> | `https://raw.githubusercontent.com/Vipp0/tv-loghi/main/generalisti/epg/central-tv.png` |
+| TV Animation | <img src="generalisti/epg/tv-animation.png" height="40"> | `https://raw.githubusercontent.com/Vipp0/tv-loghi/main/generalisti/epg/tv-animation.png` |
+| TV Animation 2 | <img src="generalisti/epg/tv-animation-2.png" height="40"> | `https://raw.githubusercontent.com/Vipp0/tv-loghi/main/generalisti/epg/tv-animation-2.png` |
 
 ## Famiglia Natale – loghi EPG
 
