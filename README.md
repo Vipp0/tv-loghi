@@ -40,6 +40,7 @@ così i loghi compaiono anche nella guida delle app Plex (Apple TV, iOS, Android
 | Universe Channel | <img src="generalisti/epg/universe-channel.png" height="40"> | `https://raw.githubusercontent.com/Vipp0/tv-loghi/main/generalisti/epg/universe-channel.png` |
 | Junior TV | <img src="generalisti/epg/junior-tv.png" height="40"> | `https://raw.githubusercontent.com/Vipp0/tv-loghi/main/generalisti/epg/junior-tv.png` |
 | Plus TV | <img src="generalisti/epg/plus-tv.png" height="40"> | `https://raw.githubusercontent.com/Vipp0/tv-loghi/main/generalisti/epg/plus-tv.png` |
+| ICS | <img src="generalisti/epg/ics.png" height="40"> | `https://raw.githubusercontent.com/Vipp0/tv-loghi/main/generalisti/epg/ics.png` |
 
 ## Famiglia Natale – loghi EPG
 
