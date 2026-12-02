@@ -41,6 +41,9 @@ così i loghi compaiono anche nella guida delle app Plex (Apple TV, iOS, Android
 | Junior TV | <img src="generalisti/epg/junior-tv.png" height="40"> | `https://raw.githubusercontent.com/Vipp0/tv-loghi/main/generalisti/epg/junior-tv.png` |
 | Plus TV | <img src="generalisti/epg/plus-tv.png" height="40"> | `https://raw.githubusercontent.com/Vipp0/tv-loghi/main/generalisti/epg/plus-tv.png` |
 | ICS | <img src="generalisti/epg/ics.png" height="40"> | `https://raw.githubusercontent.com/Vipp0/tv-loghi/main/generalisti/epg/ics.png` |
+| MTV | <img src="generalisti/epg/mtv.png" height="40"> | `https://raw.githubusercontent.com/Vipp0/tv-loghi/main/generalisti/epg/mtv.png` |
+| MTV Dance | <img src="generalisti/epg/mtv-dance.png" height="40"> | `https://raw.githubusercontent.com/Vipp0/tv-loghi/main/generalisti/epg/mtv-dance.png` |
+| MTV Live | <img src="generalisti/epg/mtv-live.png" height="40"> | `https://raw.githubusercontent.com/Vipp0/tv-loghi/main/generalisti/epg/mtv-live.png` |
 
 ## Famiglia Natale – loghi EPG
 
@@ -49,6 +52,7 @@ così i loghi compaiono anche nella guida delle app Plex (Apple TV, iOS, Android
 | Cinema Christmas | <img src="natale/epg/cinema-christmas.png" height="40"> | `https://raw.githubusercontent.com/Vipp0/tv-loghi/main/natale/epg/cinema-christmas.png` |
 | Cinema Classic Xmas | <img src="natale/epg/cinema-classic-xmas.png" height="40"> | `https://raw.githubusercontent.com/Vipp0/tv-loghi/main/natale/epg/cinema-classic-xmas.png` |
 | Christmas TV | <img src="natale/epg/christmas-tv-v2.png" height="40"> | `https://raw.githubusercontent.com/Vipp0/tv-loghi/main/natale/epg/christmas-tv-v2.png` |
+| MTV Christmas | <img src="natale/epg/mtv-christmas.png" height="40"> | `https://raw.githubusercontent.com/Vipp0/tv-loghi/main/natale/epg/mtv-christmas.png` |
 
 ## Loghi TV (bianchi, per il watermark in onda)
 
