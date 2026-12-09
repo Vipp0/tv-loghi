@@ -41,6 +41,7 @@ così i loghi compaiono anche nella guida delle app Plex (Apple TV, iOS, Android
 | Junior TV | <img src="generalisti/epg/junior-tv.png" height="40"> | `https://raw.githubusercontent.com/Vipp0/tv-loghi/main/generalisti/epg/junior-tv.png` |
 | Plus TV | <img src="generalisti/epg/plus-tv.png" height="40"> | `https://raw.githubusercontent.com/Vipp0/tv-loghi/main/generalisti/epg/plus-tv.png` |
 | ICS | <img src="generalisti/epg/ics.png" height="40"> | `https://raw.githubusercontent.com/Vipp0/tv-loghi/main/generalisti/epg/ics.png` |
+| Channel 5 | <img src="generalisti/epg/channel-5.png" height="40"> | `https://raw.githubusercontent.com/Vipp0/tv-loghi/main/generalisti/epg/channel-5.png` |
 | MTV | <img src="generalisti/epg/mtv.png" height="40"> | `https://raw.githubusercontent.com/Vipp0/tv-loghi/main/generalisti/epg/mtv.png` |
 | MTV Dance | <img src="generalisti/epg/mtv-dance.png" height="40"> | `https://raw.githubusercontent.com/Vipp0/tv-loghi/main/generalisti/epg/mtv-dance.png` |
 | MTV Live | <img src="generalisti/epg/mtv-live.png" height="40"> | `https://raw.githubusercontent.com/Vipp0/tv-loghi/main/generalisti/epg/mtv-live.png` |
