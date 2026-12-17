@@ -61,6 +61,17 @@ così i loghi compaiono anche nella guida delle app Plex (Apple TV, iOS, Android
 
 In `cinema/tv/`, `generalisti/tv/`, `natale/tv/` e `tematici/tv/`. Il watermark lo applica Tunarr al video: qui servono come copia da scaricare (es. per il Tunarr di casa).
 
+### Loghi TV animati
+
+Per Tunarr: impostazioni watermark del canale → **Enable Animation**. APNG (`.png`, bordi morbidi) consigliato, GIF come riserva.
+
+| Canale | File | Cosa fa |
+|---|---|---|
+| Starchannel (Natale) | `natale/tv/starchannel-auguri.png` / `.gif` | Ogni 10 minuti: STARCHANNEL si trasforma in AUGURI con due fiocchi di neve, una stella fa il giro dell'ellisse, dopo ~10 s torna STARCHANNEL |
+| Starchannel (Natale), prova | `natale/tv/starchannel-auguri-prova-30s.png` / `.gif` | Come sopra, ma ogni 30 secondi (per provarlo subito) |
+
+Indirizzi: `https://raw.githubusercontent.com/Vipp0/tv-loghi/main/natale/tv/starchannel-auguri.png` (e `.gif`, `-prova-30s.png`, `-prova-30s.gif`).
+
 ## Note
 
 - Il repository deve restare **pubblico**, altrimenti le app Plex non scaricano i loghi.
