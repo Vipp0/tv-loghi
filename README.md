@@ -69,8 +69,10 @@ Per Tunarr: impostazioni watermark del canale → **Enable Animation**. APNG (`.
 |---|---|---|
 | Starchannel (Natale) | `natale/tv/starchannel-auguri.png` / `.gif` | Ogni 10 minuti: STARCHANNEL si trasforma in AUGURI con due fiocchi di neve, una stella fa il giro dell'ellisse, dopo ~10 s torna STARCHANNEL |
 | Starchannel (Natale), prova | `natale/tv/starchannel-auguri-prova-30s.png` / `.gif` | Come sopra, ma ogni 30 secondi (per provarlo subito) |
+| Sci-Fi Channel (Natale) | `natale/tv/sci-fi-auguri.png` / `.gif` | Ogni 10 minuti: SCI-FI si trasforma in AUGURI, il pianeta fa il giro dell'orbita, poi nevica piano dentro l'ellisse; dopo ~10 s torna SCI-FI |
+| Sci-Fi Channel (Natale), prova | `natale/tv/sci-fi-auguri-prova-30s.png` / `.gif` | Come sopra, ma ogni 30 secondi |
 
-Indirizzi: `https://raw.githubusercontent.com/Vipp0/tv-loghi/main/natale/tv/starchannel-auguri.png` (e `.gif`, `-prova-30s.png`, `-prova-30s.gif`).
+Indirizzi: `https://raw.githubusercontent.com/Vipp0/tv-loghi/main/natale/tv/starchannel-auguri.png` (e `.gif`, `-prova-30s.png`, `-prova-30s.gif`); per Sci-Fi lo stesso con `sci-fi-auguri`.
 
 ## Note
 
