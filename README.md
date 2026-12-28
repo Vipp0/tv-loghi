@@ -77,8 +77,10 @@ Per Tunarr: impostazioni watermark del canale → **Enable Animation**. APNG (`.
 | Channel 5, prova | `generalisti/tv/channel-5-animato-prova-30s.png` / `.gif` | Come sopra, ma ogni 30 secondi |
 | MTV Christmas (a colori) | `natale/tv/mtv-christmas-neve.png` / `.gif` | Animazione continua (giro di 8 s): nevicata leggera su tutto il logo, neve accumulata sulla gamba, sulla T e a terra |
 | MTV Christmas (a colori), cappello che dondola | `natale/tv/mtv-christmas-neve-cappello.png` / `.gif` | Come sopra, in più la punta del cappello col pon pon dondola piano |
+| Christmas TV (a colori) | `natale/tv/christmas-tv-luci.png` / `.gif` | Ogni 10 minuti: le lucine si spengono, si riaccendono una dopo l'altra con un alone colorato, lampeggiano due volte e tornano accese ferme |
+| Christmas TV (a colori), prova | `natale/tv/christmas-tv-luci-prova-30s.png` / `.gif` | Come sopra, ma ogni 30 secondi |
 
-Indirizzi: `https://raw.githubusercontent.com/Vipp0/tv-loghi/main/natale/tv/starchannel-auguri.png` (e `.gif`, `-prova-30s.png`, `-prova-30s.gif`); per Sci-Fi lo stesso con `sci-fi-auguri`; Channel 5: `https://raw.githubusercontent.com/Vipp0/tv-loghi/main/generalisti/tv/channel-5-animato.png`; MTV Christmas: `https://raw.githubusercontent.com/Vipp0/tv-loghi/main/natale/tv/mtv-christmas-neve.png` (o `-neve-cappello.png`). Per MTV Christmas meglio l'APNG: la GIF ha i bordi meno puliti.
+Indirizzi: `https://raw.githubusercontent.com/Vipp0/tv-loghi/main/natale/tv/starchannel-auguri.png` (e `.gif`, `-prova-30s.png`, `-prova-30s.gif`); per Sci-Fi lo stesso con `sci-fi-auguri`; Channel 5: `https://raw.githubusercontent.com/Vipp0/tv-loghi/main/generalisti/tv/channel-5-animato.png`; MTV Christmas: `https://raw.githubusercontent.com/Vipp0/tv-loghi/main/natale/tv/mtv-christmas-neve.png` (o `-neve-cappello.png`); Christmas TV: `https://raw.githubusercontent.com/Vipp0/tv-loghi/main/natale/tv/christmas-tv-luci.png`. Per MTV Christmas meglio l'APNG: la GIF ha i bordi meno puliti.
 
 ## Note
 
